@@ -1,0 +1,6 @@
+{
+  "name": "AGROSMART V2.5",
+  "description": "Smart Plant Requirement Detection System with live BLE sensor telemetry, automated irrigation, 22 Indian languages, and plant care intelligence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
